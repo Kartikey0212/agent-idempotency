@@ -38,4 +38,4 @@ python3 demo.py
 
 Write-up: [Your AI Agent Just Ordered Twice](https://medium.com/@nigamkartikey0212/your-ai-agent-just-ordered-twice-d37898466146)
 
-MIT licence.
+MIT licence. By [Kartikey Nigam](https://kartikey-nigam.github.io).
